@@ -8,39 +8,103 @@
   "sourceURL": "https://raw.githubusercontent.com/ggjff/sidestore-source/main/apps.json",
   "apps": [
     {
-      "buildVersion": "20",
+      "buildVersion": "21",
       "bundleIdentifier": "com.ggjff.weiguang",
       "developerName": "ggjff",
-      "downloadURL": "https://github.com/ggjff/weiguang/releases/download/v0.1.20/Weiguang.ipa",
-      "iconURL": "https://raw.githubusercontent.com/ggjff/weiguang/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "localizedDescription": "原生 SwiftUI 微博客户端（核心版）：登录、推荐/关注、详情评论、发微博、主页、搜索热搜。最低 iOS 18.4。",
-      "name": "微光",
-      "size": 658015,
-      "version": "0.1.20",
-      "versionDate": "2026-12-15T06:50:44Z",
+      "downloadURL": "https://github.com/ggjff/weiguang/releases/download/v0.1.21/Weiguang.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/weiguang/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v0.1.21",
+      "localizedDescription": "原生 SwiftUI 微博客户端：推荐/关注、通知、收藏、详情评论、发微博、主页、搜索热搜。最低 iOS 18.4，iOS 26+ 液态玻璃。",
+      "name": "简微",
+      "size": 747285,
+      "version": "0.1.21",
+      "versionDate": "2026-12-16T03:24:32Z",
       "versions": [
         {
-          "version": "0.1.20",
-          "buildVersion": "20",
-          "date": "2026-12-15T06:50:44Z",
-          "downloadURL": "https://github.com/ggjff/weiguang/releases/download/v0.1.20/Weiguang.ipa",
-          "size": 658015,
-          "localizedDescription": "- 每次更新自动涨版本号\n- 源里补上图标\n- README 增加 Telegram 频道链接"
+          "version": "0.1.21",
+          "buildVersion": "21",
+          "date": "2026-12-16T03:24:32Z",
+          "downloadURL": "https://github.com/ggjff/weiguang/releases/download/v0.1.21/Weiguang.ipa",
+          "size": 747285,
+          "localizedDescription": "- 改名简微、换线条版图标\n- 新增通知页：@我 / 评论 / 赞\n- 新增收藏：卡片与详情可收藏，「我」页有收藏列表\n- 关注 / 粉丝列表：个人页点关注数、粉丝数进入，可关注 / 取关\n- 新增设置页：正文字号、深色模式、图片质量、视频自动播放\n- 适配液态玻璃（iOS 26+），新 SDK 编译，最低仍 iOS 18.4"
         }
       ]
     },
     {
-      "buildVersion": "71",
+      "buildVersion": "89",
       "bundleIdentifier": "com.ggjff.zhijian",
       "developerName": "ggjff",
-      "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.71/Zhijian.ipa",
-      "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v0.1.71",
+      "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.17/Zhijian.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v1.0.17",
       "localizedDescription": "原生 SwiftUI 知乎客户端（核心版）：推荐/热榜/关注、问题与回答详情、评论、搜索、个人页。最低 iOS 18.4。",
       "name": "知简",
-      "size": 1251362,
-      "version": "0.1.71",
-      "versionDate": "2026-12-15T22:24:19Z",
+      "size": 1404889,
+      "version": "1.0.17",
+      "versionDate": "2026-12-16T06:54:27Z",
       "versions": [
+        {
+          "version": "1.0.17",
+          "buildVersion": "89",
+          "date": "2026-12-16T06:54:27Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.17/Zhijian.ipa",
+          "size": 1404889,
+          "localizedDescription": "- 左右滑动模式真正生效：只显示当前回答，上下滑动只滚当前回答内部，左滑下一个、右滑上一个（带震动）；不显示按钮与「上拉查看」\n- 删除自加的视频全屏按钮（与系统播放器右下角全屏图标重合），全屏用系统按钮"
+        },
+        {
+          "version": "1.0.15",
+          "buildVersion": "87",
+          "date": "2026-12-16T06:42:12Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.15/Zhijian.ipa",
+          "size": 1402573,
+          "localizedDescription": "- 修复左右滑动切换不生效：改用可与滚动同时识别的横向手势\n- 左右滑动模式下不显示右边缘「下一个回答」按钮与段落间「上拉查看」"
+        },
+        {
+          "version": "1.0.13",
+          "buildVersion": "85",
+          "date": "2026-12-16T06:23:54Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.13/Zhijian.ipa",
+          "size": 1400101,
+          "localizedDescription": "- 回答页加滑动阻尼：甩动距离变短，不再一甩滑过好几个回答；惯性停稳后当前回答占屏过半自动吸附到顶部\n- 「关于」新增原则：只看不发、简洁优先\n- 回答切换方式二选一（我的→设置）：上下滑动吸附（带阻尼）或左右滑动切换（左滑下一个、右滑上一个，切换时轻震，左边缘起手仍是右滑返回）"
+        },
+        {
+          "version": "1.0.11",
+          "buildVersion": "83",
+          "date": "2026-12-16T06:01:41Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.11/Zhijian.ipa",
+          "size": 1396239,
+          "localizedDescription": "- 修复回答切换吸附与手指拖动打架：拖动中不吸附，松手时相邻回答占屏过半才整屏吸附并震动\n- 视频框按视频真实比例适配（宽按屏幕宽度），封面完整显示不再裁切\n- 内联视频右下角加全屏按钮，点开全屏播放"
+        },
+        {
+          "version": "1.0.8",
+          "buildVersion": "80",
+          "date": "2026-12-16T05:42:44Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.8/Zhijian.ipa",
+          "size": 1384772,
+          "localizedDescription": "- 修复想法竖屏视频宽度撑出屏幕、左右裁切：视频块按屏幕宽度定尺寸\n- 回答页上下滑动时，下一/上一回答占屏过半自动整屏吸附（对齐顶部），吸附时轻震一下；「我的 → 设置」新增「回答切换震动」开关（默认开）"
+        },
+        {
+          "version": "1.0.3",
+          "buildVersion": "75",
+          "date": "2026-12-16T05:10:52Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.3/Zhijian.ipa",
+          "size": 1383291,
+          "localizedDescription": "- 所有视频改为当前页内联播放：信息流、搜索、收藏、通知、个人页的视频卡与想法/正文内嵌视频，点封面原地变系统播放器播放，不再跳转视频页；多清晰度可切换，自动播放设置仍生效（默认关，关时点封面才播）\n- 修复想法视频点开显示「资源不存在」：想法视频自带播放直链，改为直接播放，不再误当视频帖打开"
+        },
+        {
+          "version": "1.0.1",
+          "buildVersion": "73",
+          "date": "2026-12-16T02:50:25Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.1/Zhijian.ipa",
+          "size": 1341593,
+          "localizedDescription": "- 修复想法与正文内嵌视频不显示：想法详情、回答/文章正文里的视频显示封面与播放入口，点击进视频页；信息流/收藏卡片加播放标识\n- 全面排查内容被丢弃：搜索结果补回视频/话题/专栏，信息流与收藏的未知类型（专栏/课程等）降级为可点卡片不再整条消失，正文表格/视频标签/多图/引用与列表内图片不再丢，想法其他段落（链接/话题等）正常显示，通知/历史打开想法自动拉正文，个人页新增想法 tab，问题页显示话题\n- GIF 动图播放：正文、想法与评论里的 GIF 自动循环播放，点开全屏也可播；设置「视频与 GIF」可关闭自动播放（关后显示静态首帧）"
+        },
+        {
+          "version": "1.0.0",
+          "buildVersion": "72",
+          "date": "2026-12-16T01:43:58Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.0/Zhijian.ipa",
+          "size": 1274205,
+          "localizedDescription": "- 正式版 1.0 发布\n- 新增视频播放：信息流/搜索/收藏里的视频可直接播放；设置里可选择默认清晰度与是否自动播放，播放页也可临时切换清晰度\n- 适配液态玻璃（iOS 26+），使用新 SDK 编译，最低仍支持 iOS 18.4\n- 修复关注列表只显示两条：过滤只作用于推荐流，关注流不再过滤；信息流一页内容太少时自动续拉下一页"
+        },
         {
           "version": "0.1.71",
           "buildVersion": "71",
@@ -56,70 +120,6 @@
           "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.47/Zhijian.ipa",
           "size": 1307338,
           "localizedDescription": "- 信息流长按可不感兴趣\n- 表情贴纸渲染（[doge] 等）"
-        },
-        {
-          "version": "0.1.46",
-          "buildVersion": "46",
-          "date": "2026-12-15T13:30:58Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.46/Zhijian.ipa",
-          "size": 1287850,
-          "localizedDescription": "- 修复回答页上下滑动切换失效\n- 收藏先入默认收藏夹，浮窗可改选（3秒自动消失）；设置可设默认收藏夹\n- 回答切换动画优化：底部露出下一个回答预览，上拉自然接上\n- 回答页作者栏新增关注/取关按钮\n- 设置新增外观页（主题/字号/banner 图开关）"
-        },
-        {
-          "version": "0.1.45",
-          "buildVersion": "45",
-          "date": "2026-12-15T13:00:18Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.45/Zhijian.ipa",
-          "size": 1230265,
-          "localizedDescription": "- 去掉回答卡片视图设置\n- 回答页去掉底部收藏/评论行（用浮动胶囊）\n- 浮动胶囊图标改黑色\n- 修复评论图片显示为「查看图片」链接\n- 修复搜索结果顶部空白行"
-        },
-        {
-          "version": "0.1.44",
-          "buildVersion": "44",
-          "date": "2026-12-15T12:43:37Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.44/Zhijian.ipa",
-          "size": 1230419,
-          "localizedDescription": "- 评论区支持展示图片\n- 设置新增正文字号（小/标准/大/特大）\n- 回答页右下角浮动评论与更多菜单（赞同/收藏/复制链接/分享）"
-        },
-        {
-          "version": "0.1.43",
-          "buildVersion": "43",
-          "date": "2026-12-15T12:30:37Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.43/Zhijian.ipa",
-          "size": 1204859,
-          "localizedDescription": "- 设置新增回答卡片视图开关\n- 「我的」banner 头像缩小并右移，不再贴边裁切\n- 页码指示缩小并移到 IP 属地右边\n- 修复搜索页搜索框下方空白占位"
-        },
-        {
-          "version": "0.1.42",
-          "buildVersion": "42",
-          "date": "2026-12-15T11:46:26Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.42/Zhijian.ipa",
-          "size": 1198351,
-          "localizedDescription": "- 「我的」banner 加高，图片上下裁切更少\n- 右划返回改为系统跟手动画（露出上一页）"
-        },
-        {
-          "version": "0.1.41",
-          "buildVersion": "41",
-          "date": "2026-12-15T11:36:32Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.41/Zhijian.ipa",
-          "size": 1199320,
-          "localizedDescription": "- 新增通知中心（分类/未读/全部已读），「我的」页入口带未读角标\n- 新增浏览历史：回答/文章/问题/想法自动记录（最多 200 条），「我的」可查看、删单条、清空，设置里可关记录\n- 新增外观设置：跟随系统/浅色/深色\n- 个人页点关注/粉丝数字可看关注与粉丝列表，可直接关注/取消关注\n- 收藏夹管理：新建/编辑/删除收藏夹（名称、描述、公开/私密），收藏夹内左滑移出内容\n- 回答/文章详情收藏按钮可取消收藏\n- 楼中楼默认展示3条，更多折叠\n- 修复展开楼中楼误触点赞\n- 右划返回改为跟手动画\n- 修复搜索页顶部空位\n- 去掉首页收藏入口（收藏夹在「我的」里）\n- 首页不显示标题文字，推荐/关注切换移到左上角与搜索同排，右上角新增收藏夹入口\n- 新增「我的收藏夹」：收藏夹列表与内容浏览，首页星标和「我的」页均可进入\n- 「我的」页退出登录移到最下边并加二次确认，避免误触\n- 「我的」页顶部加上官方 App 同款 banner 图，头像和名称叠在 banner 左下角，名称后加三角符号、点名称进个人页，顶部不再显示「我的」标题\n- 源图标更新为行书「知」（图标换新链接，刷新源即可看到新图标）\n- 源更新内容只显示当前版本，历史版本保留在源里\n- 修复已收藏回答底部收藏按钮无变化：收藏状态多位置解析，已收藏显示实心橙星和「已收藏」\n- 新增缓存上限设置（默认 500 MB，可选 100 MB/200 MB/1 GB/2 GB/不限制），超过上限启动时自动清理\n- 「我的」页版本、协议和声明收进「关于」，版本号改为显示 App 实际版本\n- 修复回答页长标题溢出顶部栏压到状态栏：改自绘顶部栏，标题多行向下展开\n- 回答页改上下滑动切换：正文滚到底继续上滑看下一个、滚到顶下拉看上一个；右边缘加可拖动位置的下滑按钮，点按看下一个回答，长回答不用滑到底；去掉左上角返回按钮，左边缘向右滑返回"
-        },
-        {
-          "version": "0.1.39",
-          "buildVersion": "39",
-          "date": "2026-12-15T10:54:35Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.39/Zhijian.ipa",
-          "size": 1088244,
-          "localizedDescription": "- 楼中楼默认展示3条，更多折叠\n- 修复展开楼中楼误触点赞\n- 右划返回改为跟手动画\n- 修复搜索页顶部空位\n- 去掉首页收藏入口（收藏夹在「我的」里）\n- 首页不显示标题文字，推荐/关注切换移到左上角与搜索同排，右上角新增收藏夹入口\n- 新增「我的收藏夹」：收藏夹列表与内容浏览，首页星标和「我的」页均可进入\n- 「我的」页退出登录移到最下边并加二次确认，避免误触\n- 「我的」页顶部加上官方 App 同款 banner 图，头像和名称叠在 banner 左下角，名称后加三角符号、点名称进个人页，顶部不再显示「我的」标题\n- 源图标更新为行书「知」（图标换新链接，刷新源即可看到新图标）\n- 源更新内容只显示当前版本，历史版本保留在源里\n- 修复已收藏回答底部收藏按钮无变化：收藏状态多位置解析，已收藏显示实心橙星和「已收藏」\n- 新增缓存上限设置（默认 500 MB，可选 100 MB/200 MB/1 GB/2 GB/不限制），超过上限启动时自动清理\n- 「我的」页版本、协议和声明收进「关于」，版本号改为显示 App 实际版本\n- 修复回答页长标题溢出顶部栏压到状态栏：改自绘顶部栏，标题多行向下展开\n- 回答页改上下滑动切换：正文滚到底继续上滑看下一个、滚到顶下拉看上一个；右边缘加可拖动位置的下滑按钮，点按看下一个回答，长回答不用滑到底；去掉左上角返回按钮，左边缘向右滑返回"
-        },
-        {
-          "version": "0.1.38",
-          "buildVersion": "38",
-          "date": "2026-12-15T10:26:20Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v0.1.38/Zhijian.ipa",
-          "size": 1085451,
-          "localizedDescription": "- 首页不显示标题文字，推荐/关注切换移到左上角与搜索同排，右上角新增收藏夹入口\n- 新增「我的收藏夹」：收藏夹列表与内容浏览，首页星标和「我的」页均可进入\n- 「我的」页退出登录移到最下边并加二次确认，避免误触\n- 「我的」页顶部加上官方 App 同款 banner 图，头像和名称叠在 banner 左下角，名称后加三角符号、点名称进个人页，顶部不再显示「我的」标题\n- 源图标更新为行书「知」（图标换新链接，刷新源即可看到新图标）\n- 源更新内容只显示当前版本，历史版本保留在源里\n- 修复已收藏回答底部收藏按钮无变化：收藏状态多位置解析，已收藏显示实心橙星和「已收藏」\n- 新增缓存上限设置（默认 500 MB，可选 100 MB/200 MB/1 GB/2 GB/不限制），超过上限启动时自动清理\n- 「我的」页版本、协议和声明收进「关于」，版本号改为显示 App 实际版本\n- 修复回答页长标题溢出顶部栏压到状态栏：改自绘顶部栏，标题多行向下展开\n- 回答页改上下滑动切换：正文滚到底继续上滑看下一个、滚到顶下拉看上一个；右边缘加可拖动位置的下滑按钮，点按看下一个回答，长回答不用滑到底；去掉左上角返回按钮，左边缘向右滑返回"
         }
       ]
     },
@@ -173,19 +173,19 @@
       "developerName": "DouDuo",
       "subtitle": "第三方抖音客户端（iOS 18 适配）",
       "localizedDescription": "第三方抖音客户端，iOS 18 适配版：deployment target 降到 18.0，Liquid Glass、scrollEdgeEffect 等 iOS 26/27 API 用兼容层降级，iOS 18 上以磨砂材质代替液态玻璃。",
-      "iconURL": "https://raw.githubusercontent.com/ggjff/DouDuo/main/DouDuo/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
-      "version": "3.0.2",
-      "versionDate": "2026-12-15T00:00:00Z",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/DouDuo/main/DouDuo/Assets.xcassets/AppIcon.appiconset/icon-1024-light.png?v=v3.0.3-b156",
+      "version": "3.0.3",
+      "versionDate": "2026-12-16T00:00:00Z",
       "versionDescription": "第三方抖音客户端，iOS 18 适配版：deployment target 降到 18.0，Liquid Glass、scrollEdgeEffect 等 iOS 26/27 API 用兼容层降级，iOS 18 上以磨砂材质代替液态玻璃。",
-      "downloadURL": "https://github.com/ggjff/DouDuo/releases/download/v3.0.2-ios18-b155/DouDuo-3.0.2-build155-unsigned.ipa",
-      "size": 23001061,
+      "downloadURL": "https://github.com/ggjff/DouDuo/releases/download/v3.0.3-ios18-b156/DouDuo-3.0.3-build156-unsigned.ipa",
+      "size": 23417853,
       "versions": [
         {
-          "version": "3.0.2",
-          "date": "2026-12-15T00:00:00Z",
+          "version": "3.0.3",
+          "date": "2026-12-16T00:00:00Z",
           "localizedDescription": "第三方抖音客户端，iOS 18 适配版：deployment target 降到 18.0，Liquid Glass、scrollEdgeEffect 等 iOS 26/27 API 用兼容层降级，iOS 18 上以磨砂材质代替液态玻璃。",
-          "downloadURL": "https://github.com/ggjff/DouDuo/releases/download/v3.0.2-ios18-b155/DouDuo-3.0.2-build155-unsigned.ipa",
-          "size": 23001061
+          "downloadURL": "https://github.com/ggjff/DouDuo/releases/download/v3.0.3-ios18-b156/DouDuo-3.0.3-build156-unsigned.ipa",
+          "size": 23417853
         }
       ]
     },
