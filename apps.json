@@ -54,17 +54,65 @@
       ]
     },
     {
-      "buildVersion": "107",
+      "buildVersion": "129",
       "bundleIdentifier": "com.ggjff.zhijian",
       "developerName": "ggjff",
-      "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.35/Zhijian.ipa",
-      "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v1.0.35",
+      "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.57/Zhijian.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v1.0.57",
       "localizedDescription": "原生 SwiftUI 知乎客户端（核心版）：推荐/热榜/关注、问题与回答详情、评论、搜索、个人页。最低 iOS 18.4。",
       "name": "知简",
-      "size": 1404030,
-      "version": "1.0.35",
-      "versionDate": "2026-12-17T06:59:45Z",
+      "size": 1423604,
+      "version": "1.0.57",
+      "versionDate": "2026-12-17T11:33:44Z",
       "versions": [
+        {
+          "version": "1.0.57",
+          "buildVersion": "129",
+          "date": "2026-12-17T11:33:44Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.57/Zhijian.ipa",
+          "size": 1423604,
+          "localizedDescription": "- 返回按钮拖动松手不再误触发返回，只有点击才返回\n- 我的页去掉卡片改空白底分割线，banner 占满屏宽顶到顶部\n- 首页信息流分割线改实线\n- 外观设置改「卡片视图」开关控制首页/我的页样式\n- 回答页长标题上滑展开、下滑折叠\n- 设置分类收进二级菜单：通用（含存储/关于）/外观/内容\n- 点评论按钮准确跳到评论开头\n- 我的页图标尺寸对齐统一\n- 浏览历史/搜索历史/热榜开关移到内容"
+        },
+        {
+          "version": "1.0.55",
+          "buildVersion": "127",
+          "date": "2026-12-17T11:05:00Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.55/Zhijian.ipa",
+          "size": 1427574,
+          "localizedDescription": "- 返回按钮拖动松手不再误触发返回，只有点击才返回\n- 我的页去掉卡片改空白底分割线，banner 占满屏宽顶到顶部\n- 首页信息流分割线改实线\n- 外观设置改「卡片视图」开关控制首页/我的页样式\n- 回答页长标题上滑展开、下滑折叠\n- 设置分类收进二级菜单：通用/外观/过滤与推荐/视频与 GIF/收藏/存储"
+        },
+        {
+          "version": "1.0.53",
+          "buildVersion": "125",
+          "date": "2026-12-17T10:40:12Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.53/Zhijian.ipa",
+          "size": 1420124,
+          "localizedDescription": "- 返回按钮拖动松手不再误触发返回，只有点击才返回\n- 我的页去掉卡片改空白底分割线，banner 占满屏宽顶到顶部\n- 首页信息流分割线改实线\n- 外观设置改「卡片视图」开关控制首页/我的页样式\n- 回答页长标题上滑展开、下滑折叠"
+        },
+        {
+          "version": "1.0.50",
+          "buildVersion": "122",
+          "date": "2026-12-17T10:00:35Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.50/Zhijian.ipa",
+          "size": 1415904,
+          "localizedDescription": "- 关注页单页拉取量加大到 50 条\n- 返回按钮拖动改全局坐标+同步手势，更跟手\n- 回答页关掉标题栏右滑返回，只用浮动按钮返回\n- 返回按钮改液态玻璃（iOS 26+；低版本用底色，与评论悬浮胶囊一致）\n- 评论区答主评论加「答主」标记（含楼中楼）"
+        },
+        {
+          "version": "1.0.42",
+          "buildVersion": "114",
+          "date": "2026-12-17T08:25:58Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.42/Zhijian.ipa",
+          "size": 1415904,
+          "localizedDescription": "- 关注页恢复 Web 动态接口，改按 offset 分页续拉更早动态（App 接口无内容）\n- 回答页放弃右滑返回，改浮动返回按钮，可拖动贴边并记住位置"
+        },
+        {
+          "version": "1.0.38",
+          "buildVersion": "110",
+          "date": "2026-12-17T07:21:48Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.38/Zhijian.ipa",
+          "size": 1405791,
+          "localizedDescription": "- 关注页改走 App 动态接口分页，修复只能看到最近几条、滑不到更早动态\n- 回答页左边缘右滑返回再修：手势探针改挂 overlay 并全树查找分页滚动视图\n- 首页顶部推荐/关注/热榜去掉分段框，改文字标签：选中变色加下划线"
+        },
         {
           "version": "1.0.35",
           "buildVersion": "107",
@@ -96,54 +144,6 @@
           "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.20/Zhijian.ipa",
           "size": 1408274,
           "localizedDescription": "- 视频全屏按钮恢复，改放顶部中间，不与系统播放器左上投屏、右上静音、右下倍速重合\n- 修复已收藏内容收藏按钮显示空心：向收藏夹接口核实收藏状态"
-        },
-        {
-          "version": "1.0.17",
-          "buildVersion": "89",
-          "date": "2026-12-16T06:54:27Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.17/Zhijian.ipa",
-          "size": 1404889,
-          "localizedDescription": "- 左右滑动模式真正生效：只显示当前回答，上下滑动只滚当前回答内部，左滑下一个、右滑上一个（带震动）；不显示按钮与「上拉查看」\n- 删除自加的视频全屏按钮（与系统播放器右下角全屏图标重合），全屏用系统按钮"
-        },
-        {
-          "version": "1.0.15",
-          "buildVersion": "87",
-          "date": "2026-12-16T06:42:12Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.15/Zhijian.ipa",
-          "size": 1402573,
-          "localizedDescription": "- 修复左右滑动切换不生效：改用可与滚动同时识别的横向手势\n- 左右滑动模式下不显示右边缘「下一个回答」按钮与段落间「上拉查看」"
-        },
-        {
-          "version": "1.0.13",
-          "buildVersion": "85",
-          "date": "2026-12-16T06:23:54Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.13/Zhijian.ipa",
-          "size": 1400101,
-          "localizedDescription": "- 回答页加滑动阻尼：甩动距离变短，不再一甩滑过好几个回答；惯性停稳后当前回答占屏过半自动吸附到顶部\n- 「关于」新增原则：只看不发、简洁优先\n- 回答切换方式二选一（我的→设置）：上下滑动吸附（带阻尼）或左右滑动切换（左滑下一个、右滑上一个，切换时轻震，左边缘起手仍是右滑返回）"
-        },
-        {
-          "version": "1.0.11",
-          "buildVersion": "83",
-          "date": "2026-12-16T06:01:41Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.11/Zhijian.ipa",
-          "size": 1396239,
-          "localizedDescription": "- 修复回答切换吸附与手指拖动打架：拖动中不吸附，松手时相邻回答占屏过半才整屏吸附并震动\n- 视频框按视频真实比例适配（宽按屏幕宽度），封面完整显示不再裁切\n- 内联视频右下角加全屏按钮，点开全屏播放"
-        },
-        {
-          "version": "1.0.8",
-          "buildVersion": "80",
-          "date": "2026-12-16T05:42:44Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.8/Zhijian.ipa",
-          "size": 1384772,
-          "localizedDescription": "- 修复想法竖屏视频宽度撑出屏幕、左右裁切：视频块按屏幕宽度定尺寸\n- 回答页上下滑动时，下一/上一回答占屏过半自动整屏吸附（对齐顶部），吸附时轻震一下；「我的 → 设置」新增「回答切换震动」开关（默认开）"
-        },
-        {
-          "version": "1.0.3",
-          "buildVersion": "75",
-          "date": "2026-12-16T05:10:52Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.3/Zhijian.ipa",
-          "size": 1383291,
-          "localizedDescription": "- 所有视频改为当前页内联播放：信息流、搜索、收藏、通知、个人页的视频卡与想法/正文内嵌视频，点封面原地变系统播放器播放，不再跳转视频页；多清晰度可切换，自动播放设置仍生效（默认关，关时点封面才播）\n- 修复想法视频点开显示「资源不存在」：想法视频自带播放直链，改为直接播放，不再误当视频帖打开"
         }
       ]
     },
