@@ -54,17 +54,41 @@
       ]
     },
     {
-      "buildVersion": "129",
+      "buildVersion": "136",
       "bundleIdentifier": "com.ggjff.zhijian",
       "developerName": "ggjff",
-      "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.57/Zhijian.ipa",
-      "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v1.0.57",
+      "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.64/Zhijian.ipa",
+      "iconURL": "https://raw.githubusercontent.com/ggjff/zhijian/main/Resources/Assets.xcassets/AppIcon.appiconset/icon-1024.png?v=v1.0.64",
       "localizedDescription": "原生 SwiftUI 知乎客户端（核心版）：推荐/热榜/关注、问题与回答详情、评论、搜索、个人页。最低 iOS 18.4。",
       "name": "知简",
-      "size": 1423604,
-      "version": "1.0.57",
-      "versionDate": "2026-12-17T11:33:44Z",
+      "size": 1456024,
+      "version": "1.0.64",
+      "versionDate": "2026-12-17T16:57:50Z",
       "versions": [
+        {
+          "version": "1.0.64",
+          "buildVersion": "136",
+          "date": "2026-12-17T16:57:50Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.64/Zhijian.ipa",
+          "size": 1456024,
+          "localizedDescription": "- 浮窗按钮全局显示（回答/问题/收藏夹等页也可随时打开，设置二级页不显示），平时吸附屏幕边缘只露一半，拖动严格跟手，松手贴边吸回\n- 回答页胶囊「更多」菜单按浮窗、收藏、赞同、分享排序，去掉复制链接"
+        },
+        {
+          "version": "1.0.61",
+          "buildVersion": "133",
+          "date": "2026-12-17T15:30:25Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.61/Zhijian.ipa",
+          "size": 1453055,
+          "localizedDescription": "- 「我的」页与设置页相似选项归为一个卡片（长按不感兴趣与记录/显示一组），注释作组尾注\n- 内容页过滤开关去掉图标，与其它设置统一\n- 外观里正文字号预览改与其它注释同格式，不再单独成卡\n- 新增浮窗：回答页右下角胶囊「更多」里加入浮窗暂存，全局浮窗按钮（带数量角标、可拖动）点开列表重看，支持清空/删除，重启保留"
+        },
+        {
+          "version": "1.0.59",
+          "buildVersion": "131",
+          "date": "2026-12-17T15:01:38Z",
+          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.59/Zhijian.ipa",
+          "size": 1437234,
+          "localizedDescription": "- 默认收藏夹选择移到「我的收藏夹」页面顶部（设置里不再单设收藏入口）\n- 设置「通用」里存储与关于直接展开，不再套一层页面\n- 卡片视图开启时评论也改卡片（评论页与正文下方内嵌评论）\n- 卡片视图开启时设置页与「我的」页每行单独成卡，不再整组卡片加实线分割"
+        },
         {
           "version": "1.0.57",
           "buildVersion": "129",
@@ -120,30 +144,6 @@
           "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.35/Zhijian.ipa",
           "size": 1404030,
           "localizedDescription": "- 去掉 Safari 扩展，改为认领 zhihu:// 跳转协议：没装官方 App 时 zhihu:// 链接直接跳知简；设置里可开关并附说明"
-        },
-        {
-          "version": "1.0.27",
-          "buildVersion": "99",
-          "date": "2026-12-17T06:41:21Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.27/Zhijian.ipa",
-          "size": 1407697,
-          "localizedDescription": "- 回答页左边缘右滑恢复系统返回，正文其余区域右滑仍是上一个回答\n- 评论改为接在回答正文下面，滚下去看；浮动胶囊评论按钮滚到评论区\n- 回答页 IP 属地后面加上编辑日期\n- 修复关注页只能看到最近动态：分页续拉页数放宽，底部常驻加载触发，更早的动态能继续往下滑\n- 支持 zhijian:// 外部跳转协议，并内置 Safari 扩展：知乎页面右下角浮动按钮一键跳知简（设置→Safari→扩展里开启）；扩展多占一个 App ID，免费自签 7 天 10 个上限需留意，证书签无此限制"
-        },
-        {
-          "version": "1.0.22",
-          "buildVersion": "94",
-          "date": "2026-12-17T02:14:23Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.22/Zhijian.ipa",
-          "size": 1384013,
-          "localizedDescription": "- 回答切换改为原生横向分页：左右滑翻页、每页独立上下滚动、相邻回答预载；移除上下吸附和切换方式设置"
-        },
-        {
-          "version": "1.0.20",
-          "buildVersion": "92",
-          "date": "2026-12-16T07:29:08Z",
-          "downloadURL": "https://github.com/ggjff/zhijian/releases/download/v1.0.20/Zhijian.ipa",
-          "size": 1408274,
-          "localizedDescription": "- 视频全屏按钮恢复，改放顶部中间，不与系统播放器左上投屏、右上静音、右下倍速重合\n- 修复已收藏内容收藏按钮显示空心：向收藏夹接口核实收藏状态"
         }
       ]
     },
